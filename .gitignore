@@ -11,6 +11,7 @@ node_modules
 dist
 dist-ssr
 *.local
+API_KEY_INSTRUCTIONS.md
 
 # Editor directories and files
 .vscode/*
