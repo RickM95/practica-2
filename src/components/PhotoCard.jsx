@@ -1,10 +1,8 @@
 function PhotoCard({ photo }) {
-  const imageUrl = `https://live.staticflickr.com/${photo.server}/${photo.id}_${photo.secret}_w.jpg`
-
   return (
     <div className="photo-card bg-white rounded-lg shadow-md overflow-hidden hover:shadow-xl transition-shadow">
       <img
-        src={imageUrl}
+        src={photo.url}
         alt={photo.title}
         className="w-full h-64 object-cover"
       />
